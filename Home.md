@@ -1,3 +1,3 @@
-Welcome to the nikhil wiki!
+Welcome to the nikhil!
 GLS200
 350Di
